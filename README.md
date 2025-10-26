@@ -1,11 +1,14 @@
 # Kachow
-## WHACK project
-Bias scanner
+This is a project made for the 2026 WHACK (Warwick Hackathon) event. 
+It is a tool for sentiment and political bias analysis of news articles. It also recommends relevant articles from other news sources.
 
+![Title page](images/IMG-20251022-WA0007.jpg)
+
+![Main page](images/IMG-20251022-WA0009.jpg)
 
 ## Setup instructions
 
-First you need to get your own API keys - YOU CAN'T STEAL MINE.
+First you need to get your own API keys.
 
 ### OpenAi
 
@@ -20,6 +23,7 @@ You need to set up a Custom Search API key for google cloud, this can be put in 
 
 ### Running setup scripts
 ```python3 database.py```
+
 ```python3 creating_wv_model.py```
 
 ### Running the server
